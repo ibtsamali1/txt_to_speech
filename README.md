@@ -1,4 +1,4 @@
-# 🎤🔊 Speech AI - Complete Speech-to-Text & Text-to-Speech Solution
+# 🎤🔊 ConverIn - Complete Speech-to-Text & Text-to-Speech Solution
 
 ## 📋 Project Summary
 
