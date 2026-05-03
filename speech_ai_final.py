@@ -18,7 +18,7 @@ class SpeechAIGUI:
     def __init__(self, root):
         """Initialize the GUI application"""
         self.root = root
-        self.root.title("🤖 Speech AI - Both Speech-to-Text & Text-to-Speech")
+        self.root.title("🤖 ConvertIn - Both Speech-to-Text & Text-to-Speech")
         self.root.geometry("950x750")
         self.root.configure(bg='#2b2b2b')
         

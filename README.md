@@ -2,7 +2,7 @@
 
 ## 📋 Project Summary
 
-**Speech AI** is a comprehensive desktop application that provides both **Speech-to-Text (STT)** and **Text-to-Speech (TTS)** capabilities in a single, user-friendly interface. The application supports **20 languages**, offers enhanced accuracy with noise filtering, and provides adjustable speech speed and volume controls. Built with a modern dark-themed GUI, it's designed for easy transcription, voice output, and multilingual support.
+**ConvertIn** is a comprehensive desktop application that provides both **Speech-to-Text (STT)** and **Text-to-Speech (TTS)** capabilities in a single, user-friendly interface. The application supports **20 languages**, offers enhanced accuracy with noise filtering, and provides adjustable speech speed and volume controls. Built with a modern dark-themed GUI, it's designed for easy transcription, voice output, and multilingual support.
 
 ---
 
